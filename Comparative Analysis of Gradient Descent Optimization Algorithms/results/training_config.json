@@ -1,0 +1,28 @@
+{
+  "dataset": "MNIST",
+  "image_size": "28x28x1",
+  "normalization": "[0, 1]",
+  "epochs": 10,
+  "batch_size": 128,
+  "validation_split": 0.1,
+  "loss": "sparse_categorical_crossentropy",
+  "random_seed": 42,
+  "optimizers": {
+    "SGD": {
+      "learning_rate": 0.001
+    },
+    "SGD + Momentum": {
+      "learning_rate": 0.001,
+      "momentum": 0.9
+    },
+    "RMSprop": {
+      "learning_rate": 0.001
+    },
+    "Adam": {
+      "learning_rate": 0.001
+    },
+    "Adagrad": {
+      "learning_rate": 0.001
+    }
+  }
+}
